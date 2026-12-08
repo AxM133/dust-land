@@ -1,17 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
 import Chevron from "@/components/Chevron";
-
-const navLinks = [
-  { label: "Home", href: "/" },
-  { label: "Game", href: "/#game" },
-  { label: "Features", href: "/#features" },
-];
+import MobileMenu from "@/components/MobileMenu";
+import { navLinks } from "@/data/navigation";
 
 export default function Header() {
   return (
-    <header className="px-4 pt-6">
-      <div className="mx-auto flex max-w-page items-center justify-center xl:justify-between">
+    <header className="px-4 pt-[30px] xl:pt-6">
+      <div className="relative mx-auto flex max-w-page items-center justify-center xl:justify-between">
         <Link href="/">
           <Image
             src="/images/logo.svg"
@@ -19,7 +15,7 @@ export default function Header() {
             width={282}
             height={152}
             loading="eager"
-            className="h-auto w-48 xl:w-[282px]"
+            className="h-auto w-[130px] xl:w-[282px]"
           />
         </Link>
 
@@ -57,6 +53,7 @@ export default function Header() {
             </Link>
           </div>
         </nav>
+        <MobileMenu />
       </div>
     </header>
   );

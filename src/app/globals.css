@@ -17,5 +17,5 @@
 body {
   background: var(--color-background);
   color: var(--color-white);
-  font-variant-numeric: lining-nums propotional-nums;
+  font-variant-numeric: lining-nums proportional-nums;
 }
