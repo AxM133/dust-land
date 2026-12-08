@@ -1,6 +1,20 @@
 @import "tailwindcss";
 
+@theme {
+  --color-background: #08090c;
+  --color-accent: #ff8e3d;
+  --color-muted: #808692;
+  --color-muted-dark: #4e525a;
+  --color-silver: #aeb5c5;
+  --container-page: 1320px;
+}
+
+@theme inline {
+  --font-sans: var(--font-syne);
+}
+
 body {
-  background: #0a0a0a;
-  color: #ffffff;
+  background: var(--color-background);
+  color: var(--color-white);
+  font-variant-numeric: lining-nums propotional-nums;
 }
