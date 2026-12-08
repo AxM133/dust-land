@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
+import { Syne } from "next/font/google";
 import "./globals.css";
+
+const syne = Syne({
+  subsets: ["latin"],
+  variable: "--font-syne",
+});
 
 export const metadata: Metadata = {
   title: "Dust Land - Open Beta Test",
@@ -9,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en">
+    <html lang="en" className={syne.variable}>
       <body className="antialiased">{children}</body>
     </html>
   );
