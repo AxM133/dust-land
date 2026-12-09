@@ -6,7 +6,7 @@ import { navLinks } from "@/data/navigation";
 
 export default function Header() {
   return (
-    <header className="px-4 pt-[30px] xl:pt-6">
+    <header className="absolute inset-x-0 top-0 z-20 px-4 pt-[30px] xl:pt-6">
       <div className="relative mx-auto flex max-w-page items-center justify-center xl:justify-between">
         <Link href="/">
           <Image
