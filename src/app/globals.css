@@ -8,6 +8,8 @@
   --color-silver: #aeb5c5;
   --color-surface: #111214;
   --container-page: 1320px;
+  --color-cta: #ff8126;
+  --color-plate: #22252b;
 }
 
 @theme inline {
@@ -18,4 +20,29 @@ body {
   background: var(--color-background);
   color: var(--color-white);
   font-variant-numeric: lining-nums proportional-nums;
+}
+
+@utility cut-top {
+  clip-path: polygon(
+    0 var(--cut),
+    var(--cut) 0,
+    calc(100% - var(--cut)) 0,
+    100% var(--cut),
+    100% 100%,
+    0 100%
+  );
+}
+
+@utility cut-top-left {
+  clip-path: polygon(var(--cut) 0, 100% 0, 100% 100%, 0 100%, 0 var(--cut));
+}
+
+@utility cut-top-right {
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--cut)) 0,
+    100% var(--cut),
+    100% 100%,
+    0 100%
+  );
 }
