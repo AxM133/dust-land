@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { socials } from "@/data/socials";
+import { socials } from "@/shared/config";
 
 export default function SocialLinks() {
   return (

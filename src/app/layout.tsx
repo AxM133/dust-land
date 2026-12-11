@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Syne } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/Header";
+import { Header } from "@/widgets/header";
 
 const syne = Syne({
   subsets: ["latin"],
