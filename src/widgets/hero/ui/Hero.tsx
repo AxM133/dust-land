@@ -1,5 +1,5 @@
 import Link from "next/link";
-import SocialLinks from "@/components/SocialLinks";
+import { SocialLinks } from "@/shared/ui";
 
 export default function Hero() {
   return (

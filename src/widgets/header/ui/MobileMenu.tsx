@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { navLinks } from "@/data/navigation";
+import { navLinks } from "../config/navigation";
 
 export default function MobileMenu() {
   const [isOpen, setIsOpen] = useState(false);

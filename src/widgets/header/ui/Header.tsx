@@ -1,8 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
-import Chevron from "@/components/Chevron";
-import MobileMenu from "@/components/MobileMenu";
-import { navLinks } from "@/data/navigation";
+import Chevron from "./Chevron";
+import MobileMenu from "./MobileMenu";
+import { navLinks } from "../config/navigation";
 
 export default function Header() {
   return (
